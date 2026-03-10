@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Viraj Maheshwari — AI/ML Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Fira+Code:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ░░ CUSTOM CURSOR ░░ -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ░░ LOADING SCREEN ░░ -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-line"></div>
+      <span class="loader-text">INITIALIZING</span>
+      <span class="loader-percent">0%</span>
+    </div>
+  </div>
+
+  <!-- ░░ SCROLL PROGRESS ░░ -->
+  <div id="scroll-progress"><div id="scroll-bar"></div></div>
+
+  <!-- ░░ NAV ░░ -->
+  <nav id="nav">
+    <div class="nav-logo">VM<span class="accent">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#timeline" class="nav-link">Journey</a></li>
+      <li><a href="#skills" class="nav-link">Stack</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="nav-terminal-btn" id="openTerminal">[ _ terminal ]</button>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ░░ MOBILE MENU ░░ -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#projects" class="mobile-link">Projects</a></li>
+      <li><a href="#timeline" class="mobile-link">Journey</a></li>
+      <li><a href="#skills" class="mobile-link">Stack</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ░░ HERO SECTION ░░ -->
+  <section id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="grain"></div>
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">AIML ENGINEER</div>
+      <h1 class="hero-name">
+        <span class="name-line reveal-up delay-1">Viraj</span>
+        <span class="name-line reveal-up delay-2">Maheshwari</span>
+      </h1>
+      <div class="hero-tagline reveal-up delay-3">
+        <span class="tagline-prefix">&gt; </span>
+        <span id="typed-text"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+      <div class="hero-cta reveal-up delay-4">
+        <a href="#projects" class="btn-primary magnetic">View Work</a>
+        <a href="#contact" class="btn-ghost magnetic">Get in Touch</a>
+      </div>
+      <div class="hero-scroll-hint reveal-up delay-5">
+        <span>scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+    <div class="hero-coords">30.7333° N / 76.7794° E</div>
+  </section>
+
+  <!-- ░░ ABOUT SECTION ░░ -->
+  <section id="about">
+    <div class="section-inner">
+      <div class="section-label">01 — About</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title split-text">Turning data<br/>into decisions.</h2>
+          <p class="about-bio">
+            I'm Viraj — a young AI/ML engineer obsessed with building systems that actually work in the real world. I bridge the gap between research-grade models and production-ready solutions, with a sharp focus on performance, clarity, and impact.
+          </p>
+          <p class="about-bio">
+            Currently exploring the edges of what's possible with neural architectures, while writing clean code in C, Python, and Java. I believe the best AI is invisible — it just makes things better.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num" data-target="3">0</span>
+              <span class="stat-label">Languages</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="100">0</span>
+              <span class="stat-label">% Committed</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="1">0</span>
+              <span class="stat-label">Goal: Ship it</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-skills">
+          <div class="skills-label">Core Languages</div>
+          <div class="skill-cards">
+            <div class="skill-card" data-skill="Python">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M8 9h3v3H8z"/><path d="M13 12h3v3h-3z"/></svg>
+              </div>
+              <span class="skill-name">Python</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:92%"></div></div>
+            </div>
+            <div class="skill-card" data-skill="C">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M14.5 8a5 5 0 1 0 0 8"/></svg>
+              </div>
+              <span class="skill-name">C</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:78%"></div></div>
+            </div>
+            <div class="skill-card" data-skill="Java">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 20s3-1 3-5V9l4-4 4 4v6c0 4 3 5 3 5"/><path d="M9 20h6"/></svg>
+              </div>
+              <span class="skill-name">Java</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:82%"></div></div>
+            </div>
+            <div class="skill-card" data-skill="ML">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v4m-5 6 5-4 5 4"/></svg>
+              </div>
+              <span class="skill-name">ML / AI</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ PROJECTS SECTION ░░ -->
+  <section id="projects">
+    <div class="section-inner">
+      <div class="section-label">02 — Projects</div>
+      <h2 class="section-title">Work in progress<span class="accent">.</span></h2>
+      <p class="section-subtitle">Building something great takes time. Here's what's coming.</p>
+      <div class="projects-grid">
+
+        <div class="project-card" data-index="01">
+          <div class="project-card-inner">
+            <div class="project-num">01</div>
+            <div class="project-status coming-soon">In Development</div>
+            <h3 class="project-title">AI Inference Engine</h3>
+            <p class="project-desc">A lightweight, optimized runtime for deploying ML models at the edge. Focused on low latency and minimal memory footprint.</p>
+            <div class="project-stack">
+              <span>Python</span><span>C</span><span>ONNX</span>
+            </div>
+            <div class="project-arrow">→</div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+
+        <div class="project-card" data-index="02">
+          <div class="project-card-inner">
+            <div class="project-num">02</div>
+            <div class="project-status coming-soon">Researching</div>
+            <h3 class="project-title">Neural Architecture Search</h3>
+            <p class="project-desc">Automated pipeline for finding optimal model architectures given compute constraints. Meta-learning meets practical engineering.</p>
+            <div class="project-stack">
+              <span>Python</span><span>PyTorch</span><span>CUDA</span>
+            </div>
+            <div class="project-arrow">→</div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+
+        <div class="project-card" data-index="03">
+          <div class="project-card-inner">
+            <div class="project-num">03</div>
+            <div class="project-status coming-soon">Prototyping</div>
+            <h3 class="project-title">Data Pipeline Framework</h3>
+            <p class="project-desc">Scalable, modular ETL framework for ML training data. Handles ingestion, transformation, versioning and validation.</p>
+            <div class="project-stack">
+              <span>Python</span><span>Java</span><span>SQL</span>
+            </div>
+            <div class="project-arrow">→</div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+
+        <div class="project-card project-card--wide" data-index="04">
+          <div class="project-card-inner">
+            <div class="project-num">04</div>
+            <div class="project-status live">More Coming</div>
+            <h3 class="project-title">Stay tuned for updates<span class="accent">.</span></h3>
+            <p class="project-desc">Working on projects that push the boundary between research and production. Follow along for updates.</p>
+            <div class="project-stack">
+              <span>C</span><span>Python</span><span>Java</span><span>ML</span>
+            </div>
+            <div class="project-arrow">→</div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ TIMELINE SECTION ░░ -->
+  <section id="timeline">
+    <div class="section-inner">
+      <div class="section-label">03 — Journey</div>
+      <h2 class="section-title">The path so far<span class="accent">.</span></h2>
+      <div class="timeline">
+
+        <div class="timeline-item" data-side="right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-year">Present</div>
+            <h3 class="timeline-title">AI/ML Engineer</h3>
+            <p class="timeline-org">Active Development</p>
+            <p class="timeline-desc">Building practical AI systems, exploring ML architectures, and writing production-grade code across C, Python and Java.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-side="left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-year">2024</div>
+            <h3 class="timeline-title">Deep Dive into ML</h3>
+            <p class="timeline-org">Self-directed Research</p>
+            <p class="timeline-desc">Immersed in neural networks, model optimization, and applied machine learning. Built foundation in mathematical underpinnings of AI.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-side="right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-year">2023</div>
+            <h3 class="timeline-title">Systems Programming</h3>
+            <p class="timeline-org">C & Low-level Engineering</p>
+            <p class="timeline-desc">Mastered memory management, data structures, and algorithms at the systems level. Performance became a first-class concern.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-side="left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-year">Origin</div>
+            <h3 class="timeline-title">First Line of Code</h3>
+            <p class="timeline-org">The beginning</p>
+            <p class="timeline-desc">Started with Java and Python. Caught the engineering bug immediately. Never looked back.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ TECH STACK / SKILLS GALAXY ░░ -->
+  <section id="skills">
+    <div class="section-inner">
+      <div class="section-label">04 — Stack</div>
+      <h2 class="section-title">Technologies<span class="accent">.</span></h2>
+      <p class="section-subtitle">Hover to explore the galaxy.</p>
+      <div class="galaxy-container">
+        <canvas id="galaxy-canvas"></canvas>
+        <div class="galaxy-center-text">AIML</div>
+        <div class="tech-tags">
+          <div class="tech-tag" style="--x:20%;--y:15%">Python</div>
+          <div class="tech-tag" style="--x:70%;--y:10%">C</div>
+          <div class="tech-tag" style="--x:80%;--y:50%">Java</div>
+          <div class="tech-tag" style="--x:60%;--y:80%">PyTorch</div>
+          <div class="tech-tag" style="--x:15%;--y:70%">NumPy</div>
+          <div class="tech-tag" style="--x:45%;--y:5%">TensorFlow</div>
+          <div class="tech-tag" style="--x:5%;--y:40%">Linux</div>
+          <div class="tech-tag" style="--x:85%;--y:85%">Git</div>
+          <div class="tech-tag" style="--x:35%;--y:90%">SQL</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ CONTACT SECTION ░░ -->
+  <section id="contact">
+    <div class="section-inner">
+      <div class="section-label">05 — Contact</div>
+      <h2 class="section-title">Let's build<br/>something<span class="accent">.</span></h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-desc">
+            I'm always open to collaborating on interesting AI/ML projects, discussing research ideas, or just geeking out about systems. Reach out.
+          </p>
+          <div class="social-links">
+            <a href="mailto:viraj@example.com" class="social-link magnetic">
+              <span class="social-icon">✉</span>
+              <span>Email</span>
+              <span class="social-arrow">↗</span>
+            </a>
+            <a href="https://github.com/" target="_blank" class="social-link magnetic">
+              <span class="social-icon">⌥</span>
+              <span>GitHub</span>
+              <span class="social-arrow">↗</span>
+            </a>
+            <a href="https://linkedin.com/" target="_blank" class="social-link magnetic">
+              <span class="social-icon">◈</span>
+              <span>LinkedIn</span>
+              <span class="social-arrow">↗</span>
+            </a>
+            <a href="https://twitter.com/" target="_blank" class="social-link magnetic">
+              <span class="social-icon">◇</span>
+              <span>Twitter / X</span>
+              <span class="social-arrow">↗</span>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" autocomplete="off" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="What are you building?" rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn-primary magnetic full-width" id="submitBtn">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-loader" hidden>Sending…</span>
+          </button>
+          <div class="form-success" id="formSuccess" hidden>Message received ✓ I'll get back to you soon.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <span class="footer-logo">VM<span class="accent">.</span></span>
+        <span class="footer-copy">© 2025 Viraj Maheshwari</span>
+      </div>
+      <div class="footer-right">
+        <span class="footer-tag">Designed & built with obsession.</span>
+      </div>
+    </div>
+    <div class="footer-line"></div>
+  </footer>
+
+  <!-- ░░ TERMINAL EASTER EGG ░░ -->
+  <div class="terminal-overlay" id="terminalOverlay">
+    <div class="terminal-window">
+      <div class="terminal-header">
+        <div class="terminal-dots">
+          <span class="dot dot-red" id="closeTerminal"></span>
+          <span class="dot dot-yellow"></span>
+          <span class="dot dot-green"></span>
+        </div>
+        <span class="terminal-title">viraj@portfolio:~</span>
+      </div>
+      <div class="terminal-body" id="terminalBody">
+        <div class="terminal-output" id="terminalOutput">
+          <p class="t-line">Welcome to Viraj's portfolio terminal.</p>
+          <p class="t-line">Type <span class="t-cmd">help</span> for available commands.</p>
+          <p class="t-line t-dim">─────────────────────────────</p>
+        </div>
+        <div class="terminal-input-row">
+          <span class="t-prompt">viraj@portfolio:~$</span>
+          <input type="text" id="terminalInput" class="terminal-input" autocomplete="off" spellcheck="false" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
